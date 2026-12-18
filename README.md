@@ -8,7 +8,7 @@ You can click the Preview link to take a look at your changes.
 </p>
 
 <p align="center">
-<img src="https://media.tenor.com/6CJ0tDKbRKgAAAAi/pokemon-gengar.gif" width="100%" height="100%" alt="Gengar!">  
+<img src="https://media.tenor.com/6CJ0tDKbRKgAAAAi/pokemon-gengar.gif" width="130" height="140" alt="Gengar!">  
 </p>
 
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=paoradox&label=Profile%20views&color=blueviolet&style=for-the-badge" alt="Zen" height="55"/> </p>
